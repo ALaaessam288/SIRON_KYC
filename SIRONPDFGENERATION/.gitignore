@@ -1,0 +1,23 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Build outputs
+out/
+build/
+
+# Compiled classes
+*.class
+
+# Logs
+*.log
+
+# System
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
